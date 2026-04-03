@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">ShopEase</div>
+        <div class="search-container"><input type="text" placeholder="Search..."><button><i class="fas fa-search"></i></button></div>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav><ul><li><a href="index.html">Home</a></li>
+				<li><a href="products.html">Products</a></li>
+				<li><a href="cart.html">Cart</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="login.html">Login</a></li>
+			</ul>
+		</nav>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Explore All Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Product">
+                <h3>Bluetooth Headphones</h3>
+                <p class="price">$29.00</p>
+                <button class="btn" onclick="addToCart('Headphones')">Add to Cart</button>
+            </div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Product"><h3>Running Shoes</h3><p class="price">$45.00</p><button class="btn" onclick="addToCart('Shoes')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Product"><h3>Luxury Watch</h3><p class="price">$199.00</p><button class="btn" onclick="addToCart('Watch')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://amateurphotographer.com/wp-content/uploads/sites/7/2023/03/Canon-Powershot-G2-AW1-2000px.jpg?w=1024"><h3>Old School Camera</h3><p class="price">$85.00</p><button class="btn" onclick="addToCart('Camera')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLJBPXpykvG03fUcZoE41JhcvH14Uaydk4LQ&s"><h3>Wireless Mouse</h3><p class="price">$15.00</p><button class="btn" onclick="addToCart('Mouse')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=400" alt="Product"><h3>Gaming Keyboard</h3><p class="price">$65.00</p><button class="btn" onclick="addToCart('Keyboard')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Product"><h3>Smartphone Pro</h3><p class="price">$799.00</p><button class="btn" onclick="addToCart('Phone')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400" alt="Product"><h3>Tablet 10 Inch</h3><p class="price">$299.00</p><button class="btn" onclick="addToCart('Tablet')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="Product"><h3>Office Laptop</h3><p class="price">$550.00</p><button class="btn" onclick="addToCart('Laptop')">Add to Cart</button></div>
+            <div class="product-card"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=400" alt="Product"><h3>Designer Chair</h3><p class="price">$120.00</p><button class="btn" onclick="addToCart('Chair')">Add to Cart</button></div>
+			
+			<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400" alt="Laptop">
+    <h3>Pro Gaming Laptop</h3>
+    <p class="price">$1,199.00</p>
+    <button class="btn" onclick="addToCart('Pro Gaming Laptop')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=400" alt="Wallet">
+    <h3>Classic Leather Wallet</h3>
+    <p class="price">$25.00</p>
+    <button class="btn" onclick="addToCart('Leather Wallet')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400" alt="Coffee Maker">
+    <h3>Espresso Coffee Maker</h3>
+    <p class="price">$79.99</p>
+    <button class="btn" onclick="addToCart('Coffee Maker')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://www.boat-lifestyle.com/cdn/shop/files/Stone_SpinXPro_1.png?v=1709717404">
+    <h3>Portable BT Speaker</h3>
+    <p class="price">$35.00</p>
+    <button class="btn" onclick="addToCart('Bluetooth Speaker')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71PybMuSYbL._AC_UY1100_.jpg">
+    <h3>Traveler Backpack</h3>
+    <p class="price">$49.00</p>
+    <button class="btn" onclick="addToCart('Backpack')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://myborosil.com/cdn/shop/files/BKE08_1.jpg">
+    <h3>Stainless Steel Kettle</h3>
+    <p class="price">$19.50</p>
+    <button class="btn" onclick="addToCart('Electric Kettle')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1534073828943-f801091bb18c?w=400" alt="Lamp">
+    <h3>LED Study Lamp</h3>
+    <p class="price">$14.99</p>
+    <button class="btn" onclick="addToCart('Desk Lamp')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Jacket">
+    <h3>Puffer Winter Jacket</h3>
+    <p class="price">$85.00</p>
+    <button class="btn" onclick="addToCart('Winter Jacket')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71rkqWqzVIL._AC_UF894,1000_QL80_.jpg">
+    <h3>Non-Slip Yoga Mat</h3>
+    <p class="price">$22.00</p>
+    <button class="btn" onclick="addToCart('Yoga Mat')">Add to Cart</button>
+</div>
+
+<div class="product-card">
+    <img src="https://bergnerhome.in/cdn/shop/files/BG-41715-PE-3_72a1660b-0c3f-4d4f-84e9-e394527c93df.jpg?v=1718982360&width=1080">
+    <h3>Insulated Water Bottle</h3>
+    <p class="price">$12.50</p>
+    <button class="btn" onclick="addToCart('Water Bottle')">Add to Cart</button>
+</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

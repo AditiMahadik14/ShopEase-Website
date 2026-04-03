@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat; min-height: 100vh;">
+    <header>
+        <div class="logo">ShopEase</div>
+        <nav><ul><li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+			</ul>
+		</nav>
+    </header>
+
+    <div class="auth-wrapper">
+        <div class="auth-card" id="login-form">
+            <h2>Login</h2>
+            <form onsubmit="handleLogin(event)">
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn">Login</button>
+            </form>
+            <p style="margin-top: 15px; font-size: 13px;">New user? <a href="#" onclick="showRegister()" style="color: var(--primary-blue);">Create an account</a></p>
+        </div>
+
+        <div class="auth-card" id="register-form" style="display: none;">
+            <h2>Register</h2>
+            <form onsubmit="handleLogin(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn">Register</button>
+            </form>
+            <p style="margin-top: 15px; font-size: 13px;">Already have an account? <a href="#" onclick="showLogin()" style="color: var(--primary-blue);">Login here</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

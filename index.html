@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ShopEase</div>
+        <div class="search-container">
+            <input type="text" placeholder="Search for products, brands and more">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Discover New Arrivals</h1>
+        <p>Grab the best deals of the season!</p>
+    </section>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Featured Products</h2>
+            <a href="products.html" style="color: var(--primary-blue); font-weight: 600;">View All</a>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Shoes">
+                <h3>Red Sports Sneakers</h3>
+                <p class="price">$59.99</p>
+                <a href="product-details.html" class="btn">View Product</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Watch">
+                <h3>Smart Watch Series X</h3>
+                <p class="price">$129.00</p>
+                <a href="product-details.html" class="btn">View Product</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphones">
+                <h3>Premium Headphones</h3>
+                <p class="price">$89.50</p>
+                <a href="product-details.html" class="btn">View Product</a>
+            </div>
+            <div class="product-card">
+                <img src="https://www.newegg.com/insider/wp-content/uploads/2019/01/camera-buying-guide-DSLR-newegg-studios-9.jpg">
+                <h3>DSLR Pro Camera</h3>
+                <p class="price">$450.00</p>
+                <a href="product-details.html" class="btn">View Product</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400" alt="Gamepad">
+                <h3>Wireless Gamepad</h3>
+                <p class="price">$45.00</p>
+                <a href="product-details.html" class="btn">View Product</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400" alt="Sunglasses">
+                <h3>Urban Sunglasses</h3>
+                <p class="price">$25.00</p>
+                <a href="product-details.html" class="btn">View Product</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div>
+            <h3>ABOUT</h3>
+            <p>Contact Us</p>
+            <p>About Us</p>
+            <p>Careers</p>
+        </div>
+        <div>
+            <h3>HELP</h3>
+            <p>Payments</p>
+            <p>Shipping</p>
+            <p>Returns</p>
+        </div>
+        <div>
+            <h3>SOCIAL</h3>
+            <p><i class="fab fa-facebook"></i> Facebook</p>
+            <p><i class="fab fa-twitter"></i> Twitter</p>
+            <p><i class="fab fa-instagram"></i> Instagram</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
